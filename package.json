@@ -1,0 +1,5 @@
+{
+  "name": "range-for-u",
+  "private": true,
+  "scripts": {"start":"node server.mjs", "dev":"node server.mjs"}
+}

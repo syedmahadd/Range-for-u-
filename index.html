@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RANGE FOR U — Men's &amp; Women's Clothing</title>
+  <meta name="description" content="Explore the RANGE FOR U collection, from sculpted outerwear and soft knits to airy linen and everyday essentials.">
+  <meta name="theme-color" content="#f5f4f2">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/glacier.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="eyewear.js"></script>
+  <script defer src="shop.js"></script>
+</head>
+<body>
+  <a class="skip" href="#shop">Skip to clothing</a>
+  <header>
+    <a class="brand" href="#top">RANGE FOR U</a>
+    <nav aria-label="Main">
+      <button class="active" data-shop="New">New In</button>
+      <button data-shop="Men">Men</button>
+      <button data-shop="Women">Women</button>
+      <a href="#lookbook">Lookbook</a>
+      <button id="drop" aria-controls="menu" aria-expanded="false">Collections <i data-icon="chevron"></i></button>
+      <div id="menu" hidden>
+        <button data-shop="All">Shop all <i data-icon="diagonal"></i></button>
+        <button data-shop="Winter">Winter</button><button data-shop="Spring">Spring</button>
+        <button data-shop="Summer">Summer</button><button data-shop="Autumn">Autumn</button>
+        <button data-shop="Essentials">Everyday essentials</button>
+      </div>
+    </nav>
+    <div class="tools">
+      <button aria-label="Search" data-panel="search"><i data-icon="search"></i></button>
+      <button aria-label="Wishlist" data-panel="wishlist"><i data-icon="heart"></i></button>
+      <button aria-label="Shopping bag" data-panel="bag"><i data-icon="bag"></i><span id="count">0</span></button>
+      <button aria-label="Menu" data-panel="mobile"><i data-icon="menu"></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="top" class="hero" aria-label="Featured collections" aria-roledescription="carousel">
+      <div class="word" aria-hidden="true">RANGE FOR U</div>
+      <div class="portrait"><img src="assets/glacier.webp" alt="Model wearing the orange Summit Puffer" fetchpriority="high"></div>
+      <div class="intro" aria-live="polite">
+        <div class="eyebrow"><b></b><span>Fall / Winter 2026</span></div>
+        <h1>Winter<br>Collection</h1>
+        <button class="cta" data-shop="Winter">Shop Collection <i data-icon="diagonal"></i></button>
+      </div>
+      <aside class="feature" aria-label="Featured product"></aside>
+      <div class="switcher">
+        <button aria-label="Previous collection" data-step="-1"><i data-icon="left"></i></button>
+        <button aria-label="Next collection" data-step="1"><i data-icon="arrow"></i></button>
+        <span id="current">01</span><div class="track"><div></div></div><span>03</span>
+      </div>
+      <a class="scroll" href="#lookbook">Scroll to explore <i data-icon="down"></i></a>
+    </section>
+    <div class="look-run">
+      <div id="lookbook" aria-hidden="true"></div>
+      <div class="look-sticky">
+      <section class="look-layout" aria-label="Shop the look" aria-roledescription="carousel">
+        <div class="eyebrow"><b></b>Seasonal lookbook</div>
+        <div class="scenes" role="group" aria-label="Choose a setting">
+          <button data-look="0" class="scene"><span>Alpine</span></button>
+          <button data-look="1" class="scene"><span>Coast</span></button>
+          <button data-look="2" class="scene"><span>City</span></button>
+          <button data-turn="-1" aria-label="Previous look"><i data-icon="left"></i></button>
+          <button data-turn="1" aria-label="Next look"><i data-icon="arrow"></i></button>
+        </div>
+        <div class="look-copy" aria-live="polite" aria-atomic="true">
+          <h2></h2>
+          <p></p>
+        </div>
+        <button class="cta" data-panel="look">Shop the look <i data-icon="diagonal"></i></button>
+        <div class="look-stage">
+          <div class="look-photos">
+            <div class="alpine">
+              <div class="fit-plane">
+                <img src="assets/storm.webp" alt="Storm Shell and sleek black sunglasses against a sunset orange backdrop">
+                <div class="fitting" aria-hidden="true">
+                  <img src="assets/storm-open.webp" alt="">
+                  <canvas width="1254" height="1254"></canvas>
+                </div>
+              </div>
+            </div>
+            <img src="assets/haze.webp" alt="Open linen shirt layered over a ribbed black tank">
+            <img src="assets/ridge.webp" alt="Orange knit beanie and heather gray hoodie">
+          </div>
+          <div class="look-index" role="group" aria-label="Look number">
+            <button data-look="0" aria-label="Alpine look">01</button>
+            <button data-look="1" aria-label="Coast look">02</button>
+            <button data-look="2" aria-label="City look">03</button>
+          </div>
+          <div class="pins"></div>
+          <button class="replay" aria-label="Replay sunglasses fitting" title="Replay sunglasses fitting"><i data-icon="replay"></i></button>
+        </div>
+      </section>
+      <section id="collections" aria-label="Shop by collection">
+        <button data-shop="Men" class="editorial reveal"><span class="photo"></span><span>Men <i data-icon="diagonal"></i></span></button>
+        <button data-shop="Women" class="editorial reveal"><span class="photo"></span><span>Women <i data-icon="diagonal"></i></span></button>
+      </section>
+      </div>
+    </div>
+    <section id="shop" aria-labelledby="shop-title">
+      <div class="heading">
+        <h2 id="shop-title" tabindex="-1">New arrivals</h2>
+        <div class="filters">
+          <label><select id="gender" aria-label="Shop by department"><option value="All">Everyone</option><option>Men</option><option>Women</option></select><i data-icon="chevron"></i></label>
+          <label><select id="season" aria-label="Collection"><option value="All">All seasons</option><option>Winter</option><option>Spring</option><option>Summer</option><option>Autumn</option><option>Essentials</option><option>Outerwear</option></select><i data-icon="chevron"></i></label>
+          <label><select id="sort" aria-label="Sort by"><option value="new">Newest</option><option value="low">Price ↑</option><option value="high">Price ↓</option></select><i data-icon="chevron"></i></label>
+        </div>
+      </div>
+      <div id="grid"></div>
+      <button id="more">View all pieces <i data-icon="plus"></i></button>
+    </section>
+    <section class="story">
+      <div class="story-copy reveal">
+        <div class="eyebrow"><b></b>Outerwear</div>
+        <h2>Warmth in<br>every layer.</h2>
+        <button data-shop="Outerwear">Shop jackets <i data-icon="diagonal"></i></button>
+      </div>
+      <div class="rail"><img src="assets/rail.webp" alt="Gray, ivory, black and orange puffer jackets on a rail" loading="lazy"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-panel">
+      <div class="foot-links">
+        <a href="#top">Home</a>
+        <button data-shop="Men">Men</button>
+        <button data-shop="Women">Women</button>
+        <a href="#lookbook">Lookbook</a>
+      </div>
+      <div class="foot-meta">
+        <div class="foot-tools">
+          <button aria-label="Search products" data-panel="search"><i data-icon="search"></i></button>
+          <button aria-label="Saved pieces" data-panel="wishlist"><i data-icon="heart"></i></button>
+          <button aria-label="Open shopping bag" data-panel="bag"><i data-icon="bag"></i></button>
+          <a href="#top" aria-label="Back to top"><i data-icon="up"></i></a>
+        </div>
+        <button data-shop="All">Shop all collections</button>
+        <span>USD $</span>
+        <span>© 2026 RANGE FOR U</span>
+      </div>
+      <div class="foot-name" aria-hidden="true">RANGE FOR U</div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="panel-title"><div class="panel"></div></dialog>
+</body>
+</html>
